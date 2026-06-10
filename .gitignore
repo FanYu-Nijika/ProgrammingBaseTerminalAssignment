@@ -1,0 +1,8 @@
+/build/
+/out/
+/release/data/
+/release/logs/
+/release/exports/
+*.o
+*.tmp
+*.bak
